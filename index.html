@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>notsag</title>
+  <meta name="description" content="notsag, from Argentina. I take console games to PC and Android, and I make tools and mods.">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="notsag">
+  <meta property="og:description" content="Console games on PC and Android. Tools and mods too.">
+  <meta property="og:url" content="https://notsagxyz.github.io/Website2/">
+  <meta property="og:image" content="https://notsagxyz.github.io/Website2/media/share.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script>document.documentElement.classList.add("three")</script>
+  <script type="module" src="site.js" onerror="document.documentElement.classList.remove('three')"></script>
+</head>
+<body>
+  <div id="stage" aria-hidden="true"></div>
+
+  <nav id="marks" aria-label="Projects">
+    <button aria-label="notsag"></button>
+    <button aria-label="Bugoblin"></button>
+    <button aria-label="Castaways Recompiled"></button>
+    <button aria-label="LittleBigRecomp"></button>
+    <button aria-label="Unlocked!"></button>
+    <button aria-label="Stealth Prompter"></button>
+    <button aria-label="Say hi"></button>
+  </nav>
+  <button id="sound" aria-pressed="false" aria-label="Sound"><i></i><i></i><i></i><i></i></button>
+
+  <main>
+    <section id="top" class="hero">
+      <div>
+        <h1>notsag</h1>
+        <p class="say">I take console games to PC and Android.</p>
+        <p class="more">Tools and mods too. From Argentina.</p>
+      </div>
+    </section>
+    <section id="bugoblin" class="bug">
+      <div>
+        <h2>Bugoblin</h2>
+        <img src="media/bugoblin.webp" width="1280" height="640" alt="Bugoblin, a green voxel goblin with a hammer, breaking a web page" loading="lazy">
+        <p class="say">He breaks your site so your users don’t.</p>
+        <p class="more">A Chrome extension. The goblin clicks everything, types nonsense and hands you the list of bugs.</p>
+        <div class="links"><a href="https://notsagxyz.github.io/bugoblin/">Play with him</a><a href="https://github.com/notsagxyz/bugoblin">See the code</a></div>
+      </div>
+    </section>
+    <section id="castaways" class="cast">
+      <div>
+        <h2>Castaways Recompiled</h2>
+        <img src="media/castaways-1.webp" width="800" height="450" alt="The game running on PC: a castaway on the beach at night" loading="lazy">
+        <p class="say">The Wii island, now a real PC game.</p>
+        <p class="more">The Sims 2: Castaway on Windows. No emulator, up to 144 FPS and 8x resolution. You bring your own disc.</p>
+        <div class="links"><a href="https://github.com/notsagxyz/Castaways-Recompiled/releases/latest">Download for Windows</a><a href="https://github.com/notsagxyz/Castaways-Recompiled">See the code</a></div>
+      </div>
+    </section>
+    <section id="littlebig" class="little">
+      <div>
+        <h2>LittleBigRecomp</h2>
+        <img src="media/littlebigrecomp.webp" width="1200" height="600" alt="LittleBigRecomp, with Sackboy holding a ball of stickers" loading="lazy">
+        <p class="say">A PSP world loose on your phone.</p>
+        <p class="more">LittleBigPlanet, native on Android. 60 fps instead of 30, no emulator. You bring your own ISO.</p>
+        <div class="links"><a href="https://github.com/notsagxyz/LittleBigRecomp/releases/latest">Download for Android</a><a href="https://github.com/notsagxyz/LittleBigRecomp">See the code</a></div>
+      </div>
+    </section>
+    <section id="unlocked" class="unl">
+      <div>
+        <h2>Unlocked!</h2>
+        <img src="media/toast-1.webp" width="536" height="133" alt="A popup that says Diamonds! Acquire diamonds" loading="lazy">
+        <p class="say">That Steam feeling, in Minecraft.</p>
+        <p class="more">Same slide, same sound, same golden glow. More than 1,400 downloads on CurseForge.</p>
+        <div class="links"><a href="https://www.curseforge.com/minecraft/mc-mods/unlocked-steam-achievement-popups">Get it on CurseForge</a><a href="https://github.com/notsagxyz/Unlocked-Steam-Achievement">See the code</a></div>
+      </div>
+    </section>
+    <section id="stealth" class="steal">
+      <div>
+        <h2>Stealth Prompter</h2>
+        <img src="media/stealth.webp" width="1200" height="600" alt="Half the screen shows the script you read, the other half shows nothing" loading="lazy">
+        <p class="say">You read it. They never see it.</p>
+        <p class="more">A teleprompter for Windows that vanishes when you share or record your screen.</p>
+        <div class="links"><a href="https://github.com/notsagxyz/Stealth-Prompter/releases/latest">Download for Windows</a><a href="https://github.com/notsagxyz/Stealth-Prompter">See the code</a></div>
+      </div>
+    </section>
+    <section id="hi" class="end">
+      <div>
+        <h2>say hi</h2>
+        <div class="links"><a href="https://github.com/notsagxyz">GitHub</a><a href="https://steamcommunity.com/id/unalterable/">Steam</a><a href="https://ko-fi.com/notsag">Ko-fi</a></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="prize" role="status">
+    <img src="icon.svg" width="62" height="62" alt="">
+    <p><b>Down the hole</b><span>Fall through six letters</span></p>
+  </div>
+</body>
+</html>

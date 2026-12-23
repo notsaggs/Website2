@@ -1,0 +1,10 @@
+{
+  "name": "notsag-website2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.js --bundle --minify --format=esm --target=es2022 --legal-comments=eof --outfile=site.js",
+    "dev": "esbuild src/main.js --bundle --format=esm --target=es2022 --outfile=site.js --servedir=. --serve=5188"
+  },
+  "devDependencies": { "esbuild": "^0.25.0", "three": "0.188.0" }
+}
